@@ -5,6 +5,16 @@ VibeCompass project's own decision log, which is private, not in your
 project's log. From 0.1.9 on, entries state each rule without a number, as the
 server's instructions and tool descriptions always have.
 
+## 0.1.12 - 2026-12-01
+
+- Depend on `@vibecompass/vibecompass` `>=0.17.5 <0.21.0`, so a new install
+  gets core 0.20.0; 0.1.11's range ended below it. The range keeps 0.17.5 as
+  its lowest version, and the tests pass on core 0.20.0 and on 0.17.5. The
+  lockfile pins core 0.20.0.
+- The tools, their inputs and limits, their responses, and the server
+  instructions are unchanged. Core 0.20.0's dispatch is a command-line
+  feature; the server reads project memory as before.
+
 ## 0.1.11 - 2026-11-24
 
 - Depend on `@vibecompass/vibecompass` `>=0.17.5 <0.20.0`, so a new install
